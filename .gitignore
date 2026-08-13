@@ -4,6 +4,8 @@ coverage/
 .env
 *.log
 .DS_Store
+.idea/
+.vscode/
 
 # Compiled test artifacts (tests/ should only ever contain .ts sources;
 # these appear if `tsc` is ever run against the base tsconfig.json instead
