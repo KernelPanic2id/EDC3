@@ -7,6 +7,8 @@ colonnes du tableau Kanban et les Ordres de Fabrication (OF) qui y circulent.
 Ce dépôt correspond à l'étude de cas *« Mise en production sécurisée de l'application Jaydee
 Kanban »* (Bloc 3 — Préparer le déploiement d'une application sécurisée, CDA).
 
+Dépôt Git : [github.com/KernelPanic2id/EDC3](https://github.com/KernelPanic2id/EDC3)
+
 ## Contexte et objectifs
 
 L'objectif de ce travail est de préparer la mise en production de l'API existante en assurant
