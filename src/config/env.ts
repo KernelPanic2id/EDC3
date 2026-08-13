@@ -36,14 +36,14 @@ try {
   env = envSchema.parse(process.env);
 } catch (error) {
   if (error instanceof z.ZodError) {
-    console.error('❌ Invalid environment variables:');
+    console.error('Invalid environment variables:');
     error.issues.forEach((issue) => {
       const path = issue.path.length > 0 ? issue.path.join('.') : 'root';
       console.error(`  - ${path}: ${issue.message}`);
     });
     process.exit(1);
   }
-  console.error('❌ Failed to load environment variables:', error);
+  console.error('Failed to load environment variables:', error);
   throw error;
 }
 

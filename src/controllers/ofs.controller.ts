@@ -23,7 +23,6 @@ export async function createOF(req: AuthRequest, res: Response): Promise<void> {
   try {
     const { title, description, columnId } = req.body;
 
-    // Find max position in the column
     const maxPosition = await OF.findOne({ columnId })
       .sort({ position: -1 })
       .select('position')
