@@ -18,6 +18,11 @@ RUN npm run build
 # Minimal runtime image: only production dependencies + compiled output.
 FROM node:20-alpine AS production
 
+LABEL Name="jaydee-kanban-api" \
+      Version="1.0.0" \
+      maintainer="Raphael Taibi <raphael.taibi@epitech.eu>" \
+      description="Jaydee Kanban - API Node.js/Express/MongoDB (image de production)"
+
 ENV NODE_ENV=production
 WORKDIR /app
 
